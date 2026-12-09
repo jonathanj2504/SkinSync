@@ -1,0 +1,6 @@
+{
+  "name": "SkinSync",
+  "description": "Personalized AI-powered skincare assistant helping young adults and university students build safe, budget-conscious skincare routines. Your skin. Your routine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
