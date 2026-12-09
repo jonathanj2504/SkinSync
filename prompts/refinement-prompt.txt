@@ -1,0 +1,12 @@
+Refine the existing SkinSync application while preserving the complete V5 core system prompt.
+Improve the interface to make it look like a professional skincare application rather than a generic chatbot.
+Use consistent sage-green and cream colours, modern typography, rounded cards, subtle shadows, and improved spacing.
+Make the three main activities clearly accessible from the home screen.
+Ensure users can navigate between activities and return to the main menu.
+Improve the distinction between required and optional input fields.
+Display morning and evening routines in separate visually distinct cards. Make ingredient conflicts and safety warnings easy to identify.
+Verify that the Generate Routine, Evaluate Products, Modify Routine, Download Routine, Reset Session, and navigation buttons are fully functional.
+Ensure that Gemini receives the complete V5 system prompt and relevant conversation history.
+Ensure optional fields can remain empty and that urgent safety concerns bypass normal routine validation.
+Fix any compilation errors, broken functionality, mobile responsiveness issues, and exposed credentials.
+Do not remove or simplify any previously established AI instructions.
